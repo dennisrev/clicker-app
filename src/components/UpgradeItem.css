@@ -1,0 +1,21 @@
+.upgrade-item {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px 0;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+.upgrade-item:hover:not(.disabled) {
+  background: #f8fafc;
+  border-color: #a0aec0;
+}
+.upgrade-item.disabled {
+  opacity: 0.6;
+  border-color: #cbd5e0;
+}
+.upgrade-item.disabled button {
+  background: #e2e8f0;
+  color: #a0aec0;
+  pointer-events: none;
+}
