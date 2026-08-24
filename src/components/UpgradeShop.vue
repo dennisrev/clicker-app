@@ -1,8 +1,10 @@
 <script setup lang="ts">
+import UpgradeItem from './UpgradeItem.vue'
 import type { Upgrade } from '../types/game'
 
 defineProps<{
   upgrades: Upgrade[]
+  points?: number
 }>()
 const emit = defineEmits(['buy'])
 const emitBuy = (id: string) => emit('buy', id)
@@ -15,6 +17,7 @@ const emitBuy = (id: string) => emit('buy', id)
       v-for="upgrade in upgrades"
       :key="upgrade.id"
       :upgrade="upgrade"
+      :points="points"
       @buy="emitBuy(upgrade.id)"
     />
   </div>

@@ -20,7 +20,7 @@ onUnmounted(() => {
   <div class="clicker-game">
     <GameButton @click="increment" />
     <ScoreDisplay :points="points" :cps="cps" />
-    <UpgradeShop :upgrades="upgrades" @buy="buyUpgrade" />
+    <UpgradeShop :upgrades="upgrades" :points="points" @buy="buyUpgrade" />
   </div>
 </template>
 

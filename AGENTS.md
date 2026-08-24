@@ -20,7 +20,7 @@ Vue 3 clicker: klik +1pt, koop upgrades, auto-clickers CPS, LocalStorage persist
 ## Rules & Formules
 - Kosten: `Math.floor(baseCost * 1.15 ** count)`
 - CPS wordt elke seconde op punten opgeteld via `setInterval`
-- Interval **muist altijd** geschaard in `onUnmounted` om memory leaks te voorkomen
+- Interval **moet altijd** geschaard in `onUnmounted` om memory leaks te voorkomen
 
 ## LocalStorage (src/composables/useGameState.ts)
 - Sla op met minimaal 500ms debounce via `setTimeout`/`clearTimeout`
